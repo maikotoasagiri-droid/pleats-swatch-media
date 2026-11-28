@@ -1414,5 +1414,24 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-28/1_70_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-28/1_70_2.jpg"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "morning",
+    "pair": [
+      50,
+      75
+    ],
+    "pattern": "DL",
+    "theme": "ダーク×ライト",
+    "accent": null,
+    "media_ids": [
+      "18028145234939169",
+      "17994108150097290"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-29/50_75_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-29/50_75_2.jpg"
+    ]
   }
 ]
