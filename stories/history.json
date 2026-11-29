@@ -1433,5 +1433,25 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-29/50_75_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-29/50_75_2.jpg"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "pair": [
+      11,
+      59
+    ],
+    "pattern": "N",
+    "theme": "フェミニン",
+    "role": "ACCENT",
+    "accent": "38 LIGHT BROWN",
+    "media_ids": [
+      "18137985172859584",
+      "17923194135460849"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-30/11_59_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-11-30/11_59_2.jpg"
+    ]
   }
 ]
