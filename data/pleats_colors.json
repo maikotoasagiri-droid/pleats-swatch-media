@@ -63,9 +63,9 @@
   "num": 15,
   "name": "BLACK",
   "rgb": [
-   39,
-   38,
-   36
+   44,
+   44,
+   46
   ],
   "notation": "Bk"
  },
@@ -210,6 +210,16 @@
   "notation": "v2"
  },
  {
+  "num": 39,
+  "name": "MUSTARD",
+  "rgb": [
+   221,
+   143,
+   46
+  ],
+  "notation": "v6"
+ },
+ {
   "num": 40,
   "name": "LIGHT BEIGE",
   "rgb": [
@@ -218,6 +228,16 @@
    133
   ],
   "notation": "lt6"
+ },
+ {
+  "num": 41,
+  "name": "BEIGE",
+  "rgb": [
+   184,
+   139,
+   87
+  ],
+  "notation": "s6"
  },
  {
   "num": 42,
@@ -480,6 +500,16 @@
   "notation": "dp20"
  },
  {
+  "num": 73,
+  "name": "LAVENDER BLUE",
+  "rgb": [
+   181,
+   168,
+   222
+  ],
+  "notation": "sf22"
+ },
+ {
   "num": 74,
   "name": "AQUA BLUE",
   "rgb": [
@@ -493,9 +523,9 @@
   "num": 75,
   "name": "NAVY",
   "rgb": [
-   48,
-   48,
-   58
+   54,
+   59,
+   79
   ],
   "notation": "dkg20"
  },
