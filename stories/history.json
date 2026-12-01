@@ -1493,5 +1493,26 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-01/52_65_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-01/52_65_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "morning",
+    "pair": [
+      53,
+      73
+    ],
+    "pattern": "B",
+    "theme": "カジュアル",
+    "role": "TIGHTEN",
+    "template": "m05",
+    "accent": "9 BLACK PEPPER",
+    "media_ids": [
+      "17949466932362647",
+      "17869802706680728"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-02/53_73_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-02/53_73_2.jpg"
+    ]
   }
 ]
