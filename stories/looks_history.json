@@ -344,5 +344,29 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-01/pl20-26aw_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-01/pl20-26aw_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "look": "pl21-26aw",
+    "key": "PL_look_2026Aug26_04_21_e8a9c4f2-8f36-47e4-96be-0247567dd542.jpg",
+    "colors": [
+      [
+        32,
+        "ORANGE"
+      ],
+      [
+        45,
+        "TERRACOTTA"
+      ]
+    ],
+    "print": null,
+    "media_ids": [
+      "17879544222585361",
+      "18128270012318854"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-03/pl21-26aw_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-03/pl21-26aw_2.jpg"
+    ]
   }
 ]
