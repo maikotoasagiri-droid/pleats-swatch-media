@@ -1619,5 +1619,26 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-05/15_76_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-05/15_76_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "pair": [
+      39,
+      43
+    ],
+    "pattern": "A",
+    "theme": "ナチュラル",
+    "role": "ACCENT",
+    "template": "m03",
+    "accent": "85 INDIGO BLUE DENIM",
+    "media_ids": [
+      "18023925971738958",
+      "18154344424488570"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/39_43_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/39_43_2.jpg"
+    ]
   }
 ]
