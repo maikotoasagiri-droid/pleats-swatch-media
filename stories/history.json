@@ -1640,5 +1640,26 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/39_43_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/39_43_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "evening",
+    "pair": [
+      17,
+      50
+    ],
+    "pattern": "N",
+    "theme": "フェミニン",
+    "role": "ACCENT",
+    "template": "m03",
+    "accent": "46 COPPER BROWN",
+    "media_ids": [
+      "17947777911364802",
+      "18664509346016036"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/17_50_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-06/17_50_2.jpg"
+    ]
   }
 ]
