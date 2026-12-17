@@ -528,5 +528,37 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-15/pl30-26aw_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-15/pl30-26aw_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "look": "pl31-26aw",
+    "key": "PL_look_2026sep25_05_31_5704f57b-7d3a-4c33-858b-a95870ccdea0.jpg",
+    "colors": [
+      [
+        57,
+        "FOREST GREEN"
+      ],
+      [
+        64,
+        "BLUE GREEN"
+      ],
+      [
+        62,
+        "GREEN"
+      ],
+      [
+        15,
+        "BLACK"
+      ]
+    ],
+    "print": null,
+    "media_ids": [
+      "18153018352577739",
+      "18156320830550883"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-17/pl31-26aw_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-17/pl31-26aw_2.jpg"
+    ]
   }
 ]
