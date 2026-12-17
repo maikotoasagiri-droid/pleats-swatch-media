@@ -1976,5 +1976,26 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-17/50_65_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-17/50_65_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "morning",
+    "pair": [
+      16,
+      19
+    ],
+    "pattern": "N",
+    "theme": "カジュアル",
+    "role": "ACCENT",
+    "template": "m03",
+    "accent": "23 BRIGHT PINK",
+    "media_ids": [
+      "18660990628062571",
+      "18121860119029803"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-18/16_19_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-18/16_19_2.jpg"
+    ]
   }
 ]
