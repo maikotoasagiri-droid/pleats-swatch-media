@@ -2018,5 +2018,26 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-18/70_74_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-18/70_74_2.jpg"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "pair": [
+      14,
+      72
+    ],
+    "pattern": "DL",
+    "theme": "ダーク×ライト",
+    "role": "SOFTEN",
+    "template": "m04",
+    "accent": 12,
+    "media_ids": [
+      "18152232220582335",
+      "18004349540818015"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-19/14_72_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/2026-12-19/14_72_2.jpg"
+    ]
   }
 ]
