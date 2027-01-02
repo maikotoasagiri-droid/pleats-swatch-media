@@ -724,5 +724,37 @@
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-29/pl39-26aw_1.jpg",
       "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2026-12-29/pl39-26aw_2.jpg"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "look": "pl40-26aw",
+    "key": "PL_look_2026oct15_06_40.jpg",
+    "colors": [
+      [
+        20,
+        "HOT PINK"
+      ],
+      [
+        24,
+        "RED"
+      ],
+      [
+        75,
+        "NAVY"
+      ],
+      [
+        15,
+        "BLACK"
+      ]
+    ],
+    "print": null,
+    "media_ids": [
+      "18125344421072468",
+      "18112601909359654"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2027-01-02/pl40-26aw_1.jpg",
+      "https://raw.githubusercontent.com/maikotoasagiri-droid/pleats-swatch-media/main/stories/looks/2027-01-02/pl40-26aw_2.jpg"
+    ]
   }
 ]
